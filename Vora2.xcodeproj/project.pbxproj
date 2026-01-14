@@ -1,0 +1,643 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		71402CAB2EE9B603001C621F /* Vora2App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CAA2EE9B603001C621F /* Vora2App.swift */; };
+		71402CAD2EE9B603001C621F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CAC2EE9B603001C621F /* ContentView.swift */; };
+		71402CAF2EE9B606001C621F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 71402CAE2EE9B606001C621F /* Assets.xcassets */; };
+		71402CB22EE9B606001C621F /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 71402CB12EE9B606001C621F /* Preview Assets.xcassets */; };
+		71402CBC2EE9B607001C621F /* Vora2Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CBB2EE9B607001C621F /* Vora2Tests.swift */; };
+		71402CC62EE9B607001C621F /* Vora2UITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CC52EE9B607001C621F /* Vora2UITests.swift */; };
+		71402CC82EE9B607001C621F /* Vora2UITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CC72EE9B607001C621F /* Vora2UITestsLaunchTests.swift */; };
+		71402CD52EE9B7F2001C621F /* Theme .swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CD42EE9B7F2001C621F /* Theme .swift */; };
+		71402CD72EE9B853001C621F /* Model .swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CD62EE9B853001C621F /* Model .swift */; };
+		71402CD92EE9B870001C621F /* BusinessViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CD82EE9B870001C621F /* BusinessViewModel.swift */; };
+		71402CDB2EE9B895001C621F /* BusinessListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CDA2EE9B895001C621F /* BusinessListView.swift */; };
+		71402CDD2EE9B8B4001C621F /* BusinessDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CDC2EE9B8B4001C621F /* BusinessDetailView.swift */; };
+		71402CDF2EE9B8D8001C621F /* CartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CDE2EE9B8D8001C621F /* CartView.swift */; };
+		71402CE12EE9B8F3001C621F /* OrdersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CE02EE9B8F3001C621F /* OrdersView.swift */; };
+		71402CE32EEB0293001C621F /* SplashScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CE22EEB0293001C621F /* SplashScreenView.swift */; };
+		71402CE52EEB038E001C621F /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CE42EEB038D001C621F /* HomeView.swift */; };
+		71402CE72EEB0492001C621F /* ExploreProductsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CE62EEB0491001C621F /* ExploreProductsView.swift */; };
+		71402CE92EEB0510001C621F /* ProductDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CE82EEB0510001C621F /* ProductDetailView.swift */; };
+		71402CEB2EEB05D8001C621F /* Product.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CEA2EEB05D8001C621F /* Product.swift */; };
+		71402CED2EEB0602001C621F /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CEC2EEB0602001C621F /* SampleData.swift */; };
+		71402CEF2EF4465D001C621F /* ProductCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71402CEE2EF4465D001C621F /* ProductCard.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		71402CB82EE9B607001C621F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 71402C9F2EE9B603001C621F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 71402CA62EE9B603001C621F;
+			remoteInfo = Vora2;
+		};
+		71402CC22EE9B607001C621F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 71402C9F2EE9B603001C621F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 71402CA62EE9B603001C621F;
+			remoteInfo = Vora2;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		71402CA72EE9B603001C621F /* Vora2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Vora2.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		71402CAA2EE9B603001C621F /* Vora2App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vora2App.swift; sourceTree = "<group>"; };
+		71402CAC2EE9B603001C621F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		71402CAE2EE9B606001C621F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		71402CB12EE9B606001C621F /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		71402CB72EE9B607001C621F /* Vora2Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Vora2Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		71402CBB2EE9B607001C621F /* Vora2Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vora2Tests.swift; sourceTree = "<group>"; };
+		71402CC12EE9B607001C621F /* Vora2UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Vora2UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		71402CC52EE9B607001C621F /* Vora2UITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vora2UITests.swift; sourceTree = "<group>"; };
+		71402CC72EE9B607001C621F /* Vora2UITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vora2UITestsLaunchTests.swift; sourceTree = "<group>"; };
+		71402CD42EE9B7F2001C621F /* Theme .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme .swift"; sourceTree = "<group>"; };
+		71402CD62EE9B853001C621F /* Model .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Model .swift"; sourceTree = "<group>"; };
+		71402CD82EE9B870001C621F /* BusinessViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusinessViewModel.swift; sourceTree = "<group>"; };
+		71402CDA2EE9B895001C621F /* BusinessListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusinessListView.swift; sourceTree = "<group>"; };
+		71402CDC2EE9B8B4001C621F /* BusinessDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusinessDetailView.swift; sourceTree = "<group>"; };
+		71402CDE2EE9B8D8001C621F /* CartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartView.swift; sourceTree = "<group>"; };
+		71402CE02EE9B8F3001C621F /* OrdersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrdersView.swift; sourceTree = "<group>"; };
+		71402CE22EEB0293001C621F /* SplashScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashScreenView.swift; sourceTree = "<group>"; };
+		71402CE42EEB038D001C621F /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		71402CE62EEB0491001C621F /* ExploreProductsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreProductsView.swift; sourceTree = "<group>"; };
+		71402CE82EEB0510001C621F /* ProductDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailView.swift; sourceTree = "<group>"; };
+		71402CEA2EEB05D8001C621F /* Product.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Product.swift; sourceTree = "<group>"; };
+		71402CEC2EEB0602001C621F /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		71402CEE2EF4465D001C621F /* ProductCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCard.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		71402CA42EE9B603001C621F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71402CB42EE9B607001C621F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71402CBE2EE9B607001C621F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		71402C9E2EE9B603001C621F = {
+			isa = PBXGroup;
+			children = (
+				71402CA92EE9B603001C621F /* Vora2 */,
+				71402CBA2EE9B607001C621F /* Vora2Tests */,
+				71402CC42EE9B607001C621F /* Vora2UITests */,
+				71402CA82EE9B603001C621F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		71402CA82EE9B603001C621F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				71402CA72EE9B603001C621F /* Vora2.app */,
+				71402CB72EE9B607001C621F /* Vora2Tests.xctest */,
+				71402CC12EE9B607001C621F /* Vora2UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		71402CA92EE9B603001C621F /* Vora2 */ = {
+			isa = PBXGroup;
+			children = (
+				71402CAA2EE9B603001C621F /* Vora2App.swift */,
+				71402CD42EE9B7F2001C621F /* Theme .swift */,
+				71402CE42EEB038D001C621F /* HomeView.swift */,
+				71402CE62EEB0491001C621F /* ExploreProductsView.swift */,
+				71402CE82EEB0510001C621F /* ProductDetailView.swift */,
+				71402CEA2EEB05D8001C621F /* Product.swift */,
+				71402CEC2EEB0602001C621F /* SampleData.swift */,
+				71402CD62EE9B853001C621F /* Model .swift */,
+				71402CD82EE9B870001C621F /* BusinessViewModel.swift */,
+				71402CAC2EE9B603001C621F /* ContentView.swift */,
+				71402CE22EEB0293001C621F /* SplashScreenView.swift */,
+				71402CDA2EE9B895001C621F /* BusinessListView.swift */,
+				71402CDC2EE9B8B4001C621F /* BusinessDetailView.swift */,
+				71402CDE2EE9B8D8001C621F /* CartView.swift */,
+				71402CE02EE9B8F3001C621F /* OrdersView.swift */,
+				71402CAE2EE9B606001C621F /* Assets.xcassets */,
+				71402CB02EE9B606001C621F /* Preview Content */,
+			);
+			path = Vora2;
+			sourceTree = "<group>";
+		};
+		71402CB02EE9B606001C621F /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				71402CB12EE9B606001C621F /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		71402CBA2EE9B607001C621F /* Vora2Tests */ = {
+			isa = PBXGroup;
+			children = (
+				71402CBB2EE9B607001C621F /* Vora2Tests.swift */,
+			);
+			path = Vora2Tests;
+			sourceTree = "<group>";
+		};
+		71402CC42EE9B607001C621F /* Vora2UITests */ = {
+			isa = PBXGroup;
+			children = (
+				71402CC52EE9B607001C621F /* Vora2UITests.swift */,
+				71402CC72EE9B607001C621F /* Vora2UITestsLaunchTests.swift */,
+				71402CEE2EF4465D001C621F /* ProductCard.swift */,
+			);
+			path = Vora2UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		71402CA62EE9B603001C621F /* Vora2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 71402CCB2EE9B607001C621F /* Build configuration list for PBXNativeTarget "Vora2" */;
+			buildPhases = (
+				71402CA32EE9B603001C621F /* Sources */,
+				71402CA42EE9B603001C621F /* Frameworks */,
+				71402CA52EE9B603001C621F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Vora2;
+			productName = Vora2;
+			productReference = 71402CA72EE9B603001C621F /* Vora2.app */;
+			productType = "com.apple.product-type.application";
+		};
+		71402CB62EE9B607001C621F /* Vora2Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 71402CCE2EE9B607001C621F /* Build configuration list for PBXNativeTarget "Vora2Tests" */;
+			buildPhases = (
+				71402CB32EE9B607001C621F /* Sources */,
+				71402CB42EE9B607001C621F /* Frameworks */,
+				71402CB52EE9B607001C621F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				71402CB92EE9B607001C621F /* PBXTargetDependency */,
+			);
+			name = Vora2Tests;
+			productName = Vora2Tests;
+			productReference = 71402CB72EE9B607001C621F /* Vora2Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		71402CC02EE9B607001C621F /* Vora2UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 71402CD12EE9B607001C621F /* Build configuration list for PBXNativeTarget "Vora2UITests" */;
+			buildPhases = (
+				71402CBD2EE9B607001C621F /* Sources */,
+				71402CBE2EE9B607001C621F /* Frameworks */,
+				71402CBF2EE9B607001C621F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				71402CC32EE9B607001C621F /* PBXTargetDependency */,
+			);
+			name = Vora2UITests;
+			productName = Vora2UITests;
+			productReference = 71402CC12EE9B607001C621F /* Vora2UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		71402C9F2EE9B603001C621F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					71402CA62EE9B603001C621F = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					71402CB62EE9B607001C621F = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 71402CA62EE9B603001C621F;
+					};
+					71402CC02EE9B607001C621F = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 71402CA62EE9B603001C621F;
+					};
+				};
+			};
+			buildConfigurationList = 71402CA22EE9B603001C621F /* Build configuration list for PBXProject "Vora2" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 71402C9E2EE9B603001C621F;
+			productRefGroup = 71402CA82EE9B603001C621F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				71402CA62EE9B603001C621F /* Vora2 */,
+				71402CB62EE9B607001C621F /* Vora2Tests */,
+				71402CC02EE9B607001C621F /* Vora2UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		71402CA52EE9B603001C621F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71402CB22EE9B606001C621F /* Preview Assets.xcassets in Resources */,
+				71402CAF2EE9B606001C621F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71402CB52EE9B607001C621F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71402CBF2EE9B607001C621F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		71402CA32EE9B603001C621F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71402CD72EE9B853001C621F /* Model .swift in Sources */,
+				71402CDD2EE9B8B4001C621F /* BusinessDetailView.swift in Sources */,
+				71402CE72EEB0492001C621F /* ExploreProductsView.swift in Sources */,
+				71402CAD2EE9B603001C621F /* ContentView.swift in Sources */,
+				71402CAB2EE9B603001C621F /* Vora2App.swift in Sources */,
+				71402CD52EE9B7F2001C621F /* Theme .swift in Sources */,
+				71402CE52EEB038E001C621F /* HomeView.swift in Sources */,
+				71402CDB2EE9B895001C621F /* BusinessListView.swift in Sources */,
+				71402CDF2EE9B8D8001C621F /* CartView.swift in Sources */,
+				71402CE32EEB0293001C621F /* SplashScreenView.swift in Sources */,
+				71402CE92EEB0510001C621F /* ProductDetailView.swift in Sources */,
+				71402CD92EE9B870001C621F /* BusinessViewModel.swift in Sources */,
+				71402CE12EE9B8F3001C621F /* OrdersView.swift in Sources */,
+				71402CED2EEB0602001C621F /* SampleData.swift in Sources */,
+				71402CEB2EEB05D8001C621F /* Product.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71402CB32EE9B607001C621F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71402CBC2EE9B607001C621F /* Vora2Tests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71402CBD2EE9B607001C621F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71402CC62EE9B607001C621F /* Vora2UITests.swift in Sources */,
+				71402CC82EE9B607001C621F /* Vora2UITestsLaunchTests.swift in Sources */,
+				71402CEF2EF4465D001C621F /* ProductCard.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		71402CB92EE9B607001C621F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 71402CA62EE9B603001C621F /* Vora2 */;
+			targetProxy = 71402CB82EE9B607001C621F /* PBXContainerItemProxy */;
+		};
+		71402CC32EE9B607001C621F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 71402CA62EE9B603001C621F /* Vora2 */;
+			targetProxy = 71402CC22EE9B607001C621F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		71402CC92EE9B607001C621F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		71402CCA2EE9B607001C621F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		71402CCC2EE9B607001C621F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Vora2/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Markez.Vora2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		71402CCD2EE9B607001C621F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Vora2/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Markez.Vora2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		71402CCF2EE9B607001C621F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Markez.Vora2Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Vora2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Vora2";
+			};
+			name = Debug;
+		};
+		71402CD02EE9B607001C621F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Markez.Vora2Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Vora2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Vora2";
+			};
+			name = Release;
+		};
+		71402CD22EE9B607001C621F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Markez.Vora2UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Vora2;
+			};
+			name = Debug;
+		};
+		71402CD32EE9B607001C621F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Markez.Vora2UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Vora2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		71402CA22EE9B603001C621F /* Build configuration list for PBXProject "Vora2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71402CC92EE9B607001C621F /* Debug */,
+				71402CCA2EE9B607001C621F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		71402CCB2EE9B607001C621F /* Build configuration list for PBXNativeTarget "Vora2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71402CCC2EE9B607001C621F /* Debug */,
+				71402CCD2EE9B607001C621F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		71402CCE2EE9B607001C621F /* Build configuration list for PBXNativeTarget "Vora2Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71402CCF2EE9B607001C621F /* Debug */,
+				71402CD02EE9B607001C621F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		71402CD12EE9B607001C621F /* Build configuration list for PBXNativeTarget "Vora2UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71402CD22EE9B607001C621F /* Debug */,
+				71402CD32EE9B607001C621F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 71402C9F2EE9B603001C621F /* Project object */;
+}
